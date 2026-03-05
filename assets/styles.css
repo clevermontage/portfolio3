@@ -1,0 +1,128 @@
+/* ================= GLOBAL ================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F0F9FF; /* Very Light Blue */
+    scroll-behavior: smooth;
+    color: #1f2937;
+}
+
+/* ================= COLOR VARIABLES ================= */
+:root {
+    --primary: #0D9488;      /* Teal */
+    --secondary: #38BDF8;    /* Sky Blue */
+    --accent: #FB7185;       /* Coral */
+    --background: #F0F9FF;   /* Very Light Blue */
+    --white: #ffffff;
+}
+
+/* ================= NAVBAR ================= */
+.bg-custom {
+    background-color: var(--primary);
+}
+
+.navbar .nav-link {
+    color: var(--white);
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+    color: var(--accent);
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+    height: 100vh;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+    padding-top: 90px;
+}
+
+/* ================= BUTTON OVERRIDE ================= */
+.btn-primary {
+    background-color: var(--accent);
+    border: none;
+    border-radius: 30px;
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary);
+    color: white;
+}
+
+/* ================= ABOUT SECTION ================= */
+#about {
+    background-color: white;
+    border-radius: 20px;
+    padding: 50px 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.skill-badge {
+    background-color: var(--secondary);
+    color: white;
+    margin: 5px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* ================= PROJECTS SECTION ================= */
+#projects {
+    background-color: var(--background);
+}
+
+.custom-card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.card-title {
+    color: var(--primary);
+}
+
+/* ================= CONTACT SECTION ================= */
+#contact {
+    background-color: white;
+    border-radius: 20px;
+    padding: 50px 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+form .form-control {
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+}
+
+form .form-control:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.25);
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background-color: var(--primary);
+}
+
+footer p {
+    margin: 0;
+}
+
+.social-link {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.social-link:hover {
+    color: white;
+}
